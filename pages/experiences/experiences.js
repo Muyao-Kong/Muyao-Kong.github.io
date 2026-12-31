@@ -2,7 +2,7 @@ const logoImgHTML = document.querySelector(".logo");
 const internsHTML = document.querySelector(".interns");
 const researchExperiencesHTML = document.querySelector(".research-experiences");
 
-const experincePromise = fetch('./experiences.json?v=20261105-3');
+const experincePromise = fetch('./experiences.json?v=20261230-1');
 ////-------------------------------窗口-------------------------------
 function logoToHomepage(){
     logoImgHTML.addEventListener("click", () => {

@@ -46,13 +46,6 @@ function renderProjectSection(sectionData) {
         projectTitle.textContent = projectData.name;
         article.appendChild(projectTitle);
 
-        if (projectData.role || projectData.location || projectData.duration) {
-            const role = document.createElement("p");
-            role.className = "research-role";
-            role.textContent = [projectData.role, projectData.location, projectData.duration].filter(Boolean).join(" | ");
-            article.appendChild(role);
-        }
-
         const projectBody = projectData.figure ? document.createElement("div") : article;
         const projectCopy = projectData.figure ? document.createElement("div") : article;
         if (projectData.figure) {
@@ -104,7 +97,7 @@ function renderProjectSection(sectionData) {
 
 function fetchResearch() {
     const dataSource = researchInfo.dataset.source || "./research.json";
-    fetch(`${dataSource}?v=20261105-5`)
+    fetch(`${dataSource}?v=20261230-1`)
         .then(res => {
             if (!res.ok) {
                 throw new Error("network response was not ok");

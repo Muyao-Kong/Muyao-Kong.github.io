@@ -15,7 +15,7 @@ const hMoreInfo = document.querySelector("#h-more-info");
 //可能用得上？
 const otherHTML = document.querySelector("#other");
 
-const educationPromise = fetch('./education.json?v=20261105-1')
+const educationPromise = fetch('./education.json?v=20261230-1')
 
 ////-------------------------------窗口-------------------------------
 function logoToHomepage(){

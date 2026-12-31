@@ -4,7 +4,7 @@
         "logo_1x": "../../assets/nyu-480.png",
         "logo_2x": "../../assets/nyu.png",
         "location": "New York, NY",
-        "graduation_date": "Expected Dec 2026",
+        "graduation_date": "Sept 2023 - Dec 2026",
         "gpa": [
 
         ],
@@ -12,7 +12,9 @@
         "major": "Computer Science",
         "minor": "Mathematics",
         "more": [
-            "Dean's List"
+            "Cum Laude (2027)",
+            "Julius Silver Scholarship (2026)",
+            "Dean's List (2024, 2025, 2026)"
         ],
         "coursework": [
             "Natural Language Processing with Representation Learning",

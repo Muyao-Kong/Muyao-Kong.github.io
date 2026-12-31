@@ -55,10 +55,6 @@
     margin-bottom: 4px;
 }
 
-#contents .research-project .research-role {
-    font-weight: 400;
-}
-
 #contents .research-project-body {
     display: grid;
     grid-template-columns: minmax(0, 1fr) min(40%, 420px);

@@ -46,7 +46,7 @@
 
     document.querySelectorAll("[data-publications-source]").forEach(container => {
         const source = new URL(container.dataset.publicationsSource, document.baseURI);
-        source.searchParams.set("v", "20261105-7");
+        source.searchParams.set("v", "20261230-1");
 
         fetch(source.href)
             .then(res => {
